@@ -1,0 +1,8 @@
+{
+  "name": "AppiumAutomation_ApiDemos",
+  "tests": 56,
+  "result": "56 / 56 · emulator",
+  "passed": 56,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
